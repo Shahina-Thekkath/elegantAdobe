@@ -2,7 +2,7 @@ const Wallet = require('../../models/walletSchema');
 const User = require('../../models/userSchma');
 const { STATUS_CODES, MESSAGES } = require("../../constants");
 
-const getWallet = async (req, res) => {
+const getWallet = async (req, res)  => {
   try {
     const user = req.session.user || req.session.passport;
     const userId = user._id;
